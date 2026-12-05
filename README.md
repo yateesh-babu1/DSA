@@ -44,6 +44,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/yateesh-babu1/DSA/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/yateesh-babu1/DSA/tree/master/0015-3sum) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/yateesh-babu1/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0042-trapping-rain-water](https://github.com/yateesh-babu1/DSA/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/yateesh-babu1/DSA/tree/master/0075-sort-colors) |
 | [0283-move-zeroes](https://github.com/yateesh-babu1/DSA/tree/master/0283-move-zeroes) |
@@ -141,4 +142,8 @@
 |  |
 | ------- |
 | [1314-matrix-block-sum](https://github.com/yateesh-babu1/DSA/tree/master/1314-matrix-block-sum) |
+## Linked List
+|  |
+| ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/yateesh-babu1/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 <!---LeetCode Topics End-->
