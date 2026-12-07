@@ -149,6 +149,7 @@
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/yateesh-babu1/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/yateesh-babu1/DSA/tree/master/0160-intersection-of-two-linked-lists) |
+| [0203-remove-linked-list-elements](https://github.com/yateesh-babu1/DSA/tree/master/0203-remove-linked-list-elements) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/yateesh-babu1/DSA/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 ## Depth-First Search
 |  |
@@ -158,4 +159,8 @@
 |  |
 | ------- |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/yateesh-babu1/DSA/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+## Recursion
+|  |
+| ------- |
+| [0203-remove-linked-list-elements](https://github.com/yateesh-babu1/DSA/tree/master/0203-remove-linked-list-elements) |
 <!---LeetCode Topics End-->
