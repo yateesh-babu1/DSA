@@ -11,7 +11,7 @@
 class Solution {
     public ListNode reverseKGroup(ListNode head, int k) {
         Stack<ListNode>st=new Stack<>();
-        if(head==null || k==1 || head.next==null) return head;
+        if(head==null || k==1) return head;
         ListNode x=null;
         ListNode y=head;
         ListNode temp=head;
