@@ -11,6 +11,7 @@
 | [0075-sort-colors](https://github.com/yateesh-babu1/DSA/tree/master/0075-sort-colors) |
 | [0209-minimum-size-subarray-sum](https://github.com/yateesh-babu1/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/yateesh-babu1/DSA/tree/master/0217-contains-duplicate) |
+| [0239-sliding-window-maximum](https://github.com/yateesh-babu1/DSA/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/yateesh-babu1/DSA/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/yateesh-babu1/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/yateesh-babu1/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -93,6 +94,7 @@
 ## Queue
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/yateesh-babu1/DSA/tree/master/0239-sliding-window-maximum) |
 | [0387-first-unique-character-in-a-string](https://github.com/yateesh-babu1/DSA/tree/master/0387-first-unique-character-in-a-string) |
 ## Counting
 |  |
@@ -138,6 +140,7 @@
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/yateesh-babu1/DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [0239-sliding-window-maximum](https://github.com/yateesh-babu1/DSA/tree/master/0239-sliding-window-maximum) |
 | [0713-subarray-product-less-than-k](https://github.com/yateesh-babu1/DSA/tree/master/0713-subarray-product-less-than-k) |
 | [0930-binary-subarrays-with-sum](https://github.com/yateesh-babu1/DSA/tree/master/0930-binary-subarrays-with-sum) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/yateesh-babu1/DSA/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -202,4 +205,16 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/yateesh-babu1/DSA/tree/master/0141-linked-list-cycle) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/yateesh-babu1/DSA/tree/master/0239-sliding-window-maximum) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/yateesh-babu1/DSA/tree/master/0239-sliding-window-maximum) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/yateesh-babu1/DSA/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
