@@ -125,6 +125,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/yateesh-babu1/DSA/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/yateesh-babu1/DSA/tree/master/0042-trapping-rain-water) |
+| [0155-min-stack](https://github.com/yateesh-babu1/DSA/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/yateesh-babu1/DSA/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/yateesh-babu1/DSA/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/yateesh-babu1/DSA/tree/master/0503-next-greater-element-ii) |
@@ -219,4 +220,8 @@
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/yateesh-babu1/DSA/tree/master/0239-sliding-window-maximum) |
+## Design
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/yateesh-babu1/DSA/tree/master/0155-min-stack) |
 <!---LeetCode Topics End-->
