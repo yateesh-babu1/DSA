@@ -29,6 +29,7 @@
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/yateesh-babu1/DSA/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/yateesh-babu1/DSA/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/yateesh-babu1/DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/yateesh-babu1/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
@@ -81,6 +82,7 @@
 | [0217-contains-duplicate](https://github.com/yateesh-babu1/DSA/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/yateesh-babu1/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/yateesh-babu1/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/yateesh-babu1/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## String
 |  |
 | ------- |
@@ -115,6 +117,7 @@
 | [0011-container-with-most-water](https://github.com/yateesh-babu1/DSA/tree/master/0011-container-with-most-water) |
 | [0678-valid-parenthesis-string](https://github.com/yateesh-babu1/DSA/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/yateesh-babu1/DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/yateesh-babu1/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -170,6 +173,7 @@
 | ------- |
 | [1716-calculate-money-in-leetcode-bank](https://github.com/yateesh-babu1/DSA/tree/master/1716-calculate-money-in-leetcode-bank) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/yateesh-babu1/DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/yateesh-babu1/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Matrix
 |  |
 | ------- |
