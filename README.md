@@ -65,6 +65,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/yateesh-babu1/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/yateesh-babu1/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/yateesh-babu1/DSA/tree/master/0876-middle-of-the-linked-list) |
+| [1721-swapping-nodes-in-a-linked-list](https://github.com/yateesh-babu1/DSA/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/yateesh-babu1/DSA/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [3884-first-matching-character-from-both-ends](https://github.com/yateesh-babu1/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
@@ -196,6 +197,7 @@
 | [0234-palindrome-linked-list](https://github.com/yateesh-babu1/DSA/tree/master/0234-palindrome-linked-list) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/yateesh-babu1/DSA/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/yateesh-babu1/DSA/tree/master/0876-middle-of-the-linked-list) |
+| [1721-swapping-nodes-in-a-linked-list](https://github.com/yateesh-babu1/DSA/tree/master/1721-swapping-nodes-in-a-linked-list) |
 ## Depth-First Search
 |  |
 | ------- |
