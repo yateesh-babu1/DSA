@@ -27,6 +27,7 @@
 | [1207-unique-number-of-occurrences](https://github.com/yateesh-babu1/DSA/tree/master/1207-unique-number-of-occurrences) |
 | [1314-matrix-block-sum](https://github.com/yateesh-babu1/DSA/tree/master/1314-matrix-block-sum) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/yateesh-babu1/DSA/tree/master/1855-maximum-distance-between-a-pair-of-values) |
+| [2016-maximum-difference-between-increasing-elements](https://github.com/yateesh-babu1/DSA/tree/master/2016-maximum-difference-between-increasing-elements) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/yateesh-babu1/DSA/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/yateesh-babu1/DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/yateesh-babu1/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
