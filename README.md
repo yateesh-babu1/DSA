@@ -12,6 +12,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/yateesh-babu1/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/yateesh-babu1/DSA/tree/master/0217-contains-duplicate) |
 | [0239-sliding-window-maximum](https://github.com/yateesh-babu1/DSA/tree/master/0239-sliding-window-maximum) |
+| [0268-missing-number](https://github.com/yateesh-babu1/DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/yateesh-babu1/DSA/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/yateesh-babu1/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/yateesh-babu1/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -40,6 +41,7 @@
 | [0141-linked-list-cycle](https://github.com/yateesh-babu1/DSA/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/yateesh-babu1/DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0217-contains-duplicate](https://github.com/yateesh-babu1/DSA/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/yateesh-babu1/DSA/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/yateesh-babu1/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/yateesh-babu1/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/yateesh-babu1/DSA/tree/master/0387-first-unique-character-in-a-string) |
@@ -76,6 +78,7 @@
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/yateesh-babu1/DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [0268-missing-number](https://github.com/yateesh-babu1/DSA/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/yateesh-babu1/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/yateesh-babu1/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0713-subarray-product-less-than-k](https://github.com/yateesh-babu1/DSA/tree/master/0713-subarray-product-less-than-k) |
@@ -86,6 +89,7 @@
 | [0015-3sum](https://github.com/yateesh-babu1/DSA/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/yateesh-babu1/DSA/tree/master/0075-sort-colors) |
 | [0217-contains-duplicate](https://github.com/yateesh-babu1/DSA/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/yateesh-babu1/DSA/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/yateesh-babu1/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/yateesh-babu1/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/yateesh-babu1/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -185,6 +189,7 @@
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/yateesh-babu1/DSA/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/yateesh-babu1/DSA/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/yateesh-babu1/DSA/tree/master/0342-power-of-four) |
 | [1716-calculate-money-in-leetcode-bank](https://github.com/yateesh-babu1/DSA/tree/master/1716-calculate-money-in-leetcode-bank) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/yateesh-babu1/DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -334,6 +339,7 @@
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/yateesh-babu1/DSA/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/yateesh-babu1/DSA/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/yateesh-babu1/DSA/tree/master/0338-counting-bits) |
 | [0342-power-of-four](https://github.com/yateesh-babu1/DSA/tree/master/0342-power-of-four) |
 ## Simulation
