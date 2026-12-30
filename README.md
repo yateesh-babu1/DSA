@@ -28,6 +28,7 @@
 | [1314-matrix-block-sum](https://github.com/yateesh-babu1/DSA/tree/master/1314-matrix-block-sum) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/yateesh-babu1/DSA/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/yateesh-babu1/DSA/tree/master/2016-maximum-difference-between-increasing-elements) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/yateesh-babu1/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/yateesh-babu1/DSA/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/yateesh-babu1/DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/yateesh-babu1/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -49,6 +50,7 @@
 | [0930-binary-subarrays-with-sum](https://github.com/yateesh-babu1/DSA/tree/master/0930-binary-subarrays-with-sum) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/yateesh-babu1/DSA/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1207-unique-number-of-occurrences](https://github.com/yateesh-babu1/DSA/tree/master/1207-unique-number-of-occurrences) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/yateesh-babu1/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/yateesh-babu1/DSA/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [3842-toggle-light-bulbs](https://github.com/yateesh-babu1/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
@@ -98,6 +100,7 @@
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/yateesh-babu1/DSA/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/yateesh-babu1/DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/yateesh-babu1/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/yateesh-babu1/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/yateesh-babu1/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Queue
 |  |
@@ -108,6 +111,7 @@
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/yateesh-babu1/DSA/tree/master/0387-first-unique-character-in-a-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/yateesh-babu1/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Quicksort
 |  |
 | ------- |
