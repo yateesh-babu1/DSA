@@ -12,6 +12,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/yateesh-babu1/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/yateesh-babu1/DSA/tree/master/0217-contains-duplicate) |
 | [0239-sliding-window-maximum](https://github.com/yateesh-babu1/DSA/tree/master/0239-sliding-window-maximum) |
+| [0260-single-number-iii](https://github.com/yateesh-babu1/DSA/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/yateesh-babu1/DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/yateesh-babu1/DSA/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/yateesh-babu1/DSA/tree/master/0349-intersection-of-two-arrays) |
@@ -339,6 +340,7 @@
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/yateesh-babu1/DSA/tree/master/0231-power-of-two) |
+| [0260-single-number-iii](https://github.com/yateesh-babu1/DSA/tree/master/0260-single-number-iii) |
 | [0268-missing-number](https://github.com/yateesh-babu1/DSA/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/yateesh-babu1/DSA/tree/master/0338-counting-bits) |
 | [0342-power-of-four](https://github.com/yateesh-babu1/DSA/tree/master/0342-power-of-four) |
