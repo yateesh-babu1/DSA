@@ -185,6 +185,7 @@
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/yateesh-babu1/DSA/tree/master/0231-power-of-two) |
+| [0342-power-of-four](https://github.com/yateesh-babu1/DSA/tree/master/0342-power-of-four) |
 | [1716-calculate-money-in-leetcode-bank](https://github.com/yateesh-babu1/DSA/tree/master/1716-calculate-money-in-leetcode-bank) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/yateesh-babu1/DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/yateesh-babu1/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -236,6 +237,7 @@
 | [0206-reverse-linked-list](https://github.com/yateesh-babu1/DSA/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/yateesh-babu1/DSA/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/yateesh-babu1/DSA/tree/master/0234-palindrome-linked-list) |
+| [0342-power-of-four](https://github.com/yateesh-babu1/DSA/tree/master/0342-power-of-four) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -333,6 +335,7 @@
 | ------- |
 | [0231-power-of-two](https://github.com/yateesh-babu1/DSA/tree/master/0231-power-of-two) |
 | [0338-counting-bits](https://github.com/yateesh-babu1/DSA/tree/master/0338-counting-bits) |
+| [0342-power-of-four](https://github.com/yateesh-babu1/DSA/tree/master/0342-power-of-four) |
 ## Simulation
 |  |
 | ------- |
