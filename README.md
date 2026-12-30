@@ -124,6 +124,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/yateesh-babu1/DSA/tree/master/0042-trapping-rain-water) |
+| [0338-counting-bits](https://github.com/yateesh-babu1/DSA/tree/master/0338-counting-bits) |
 | [0678-valid-parenthesis-string](https://github.com/yateesh-babu1/DSA/tree/master/0678-valid-parenthesis-string) |
 ## Stack
 |  |
@@ -318,4 +319,8 @@
 | [0501-find-mode-in-binary-search-tree](https://github.com/yateesh-babu1/DSA/tree/master/0501-find-mode-in-binary-search-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/yateesh-babu1/DSA/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/yateesh-babu1/DSA/tree/master/0701-insert-into-a-binary-search-tree) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0338-counting-bits](https://github.com/yateesh-babu1/DSA/tree/master/0338-counting-bits) |
 <!---LeetCode Topics End-->
