@@ -31,6 +31,7 @@
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/yateesh-babu1/DSA/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/yateesh-babu1/DSA/tree/master/2016-maximum-difference-between-increasing-elements) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/yateesh-babu1/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2425-bitwise-xor-of-all-pairings](https://github.com/yateesh-babu1/DSA/tree/master/2425-bitwise-xor-of-all-pairings) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/yateesh-babu1/DSA/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/yateesh-babu1/DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/yateesh-babu1/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -344,8 +345,13 @@
 | [0268-missing-number](https://github.com/yateesh-babu1/DSA/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/yateesh-babu1/DSA/tree/master/0338-counting-bits) |
 | [0342-power-of-four](https://github.com/yateesh-babu1/DSA/tree/master/0342-power-of-four) |
+| [2425-bitwise-xor-of-all-pairings](https://github.com/yateesh-babu1/DSA/tree/master/2425-bitwise-xor-of-all-pairings) |
 ## Simulation
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/yateesh-babu1/DSA/tree/master/3842-toggle-light-bulbs) |
+## Brainteaser
+|  |
+| ------- |
+| [2425-bitwise-xor-of-all-pairings](https://github.com/yateesh-babu1/DSA/tree/master/2425-bitwise-xor-of-all-pairings) |
 <!---LeetCode Topics End-->
