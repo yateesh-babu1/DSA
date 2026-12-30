@@ -180,6 +180,7 @@
 ## Math
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/yateesh-babu1/DSA/tree/master/0231-power-of-two) |
 | [1716-calculate-money-in-leetcode-bank](https://github.com/yateesh-babu1/DSA/tree/master/1716-calculate-money-in-leetcode-bank) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/yateesh-babu1/DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/yateesh-babu1/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -229,6 +230,7 @@
 | [0025-reverse-nodes-in-k-group](https://github.com/yateesh-babu1/DSA/tree/master/0025-reverse-nodes-in-k-group) |
 | [0203-remove-linked-list-elements](https://github.com/yateesh-babu1/DSA/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/yateesh-babu1/DSA/tree/master/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/yateesh-babu1/DSA/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/yateesh-babu1/DSA/tree/master/0234-palindrome-linked-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -325,6 +327,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/yateesh-babu1/DSA/tree/master/0231-power-of-two) |
 | [0338-counting-bits](https://github.com/yateesh-babu1/DSA/tree/master/0338-counting-bits) |
 ## Simulation
 |  |
